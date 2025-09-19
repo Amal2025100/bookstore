@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1200" viewBox="0 0 800 1200">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#004D40"/>
+      <stop offset="100%" stop-color="#26A69A"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1200" fill="url(#g)"/>
+  <rect x="60" y="60" width="680" height="1080" fill="rgba(255,255,255,0.08)" rx="24"/>
+  <g fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif">
+    <text x="60" y="200" font-size="56" font-weight="700">Advanced Dart</text>
+    <text x="60" y="270" font-size="28" opacity="0.9">By Sara</text>
+  </g>
+  <g transform="translate(60, 330)">
+    <rect width="220" height="220" fill="#fff" opacity="0.15" rx="20"/>
+    <circle cx="110" cy="110" r="80" fill="#B2DFDB"/>
+    <path d="M110 40 A70 70 0 1 1 109.9 40" fill="#E0F2F1"/>
+  </g>
+</svg>
